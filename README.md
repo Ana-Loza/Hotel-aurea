@@ -1,4 +1,4 @@
-# Hotel Paraíso
+# Hotel Áurea
 
 Proyecto académico de React y Vite. La interfaz está en español y usa soles (PEN). Las habitaciones, tarifas y servicios son datos de ejemplo. El IGV del ejercicio es 18 % y se aplica al subtotal de alojamiento más servicios. El desayuno cuesta S/ 25 por noche y el estacionamiento S/ 15 por noche.
 
